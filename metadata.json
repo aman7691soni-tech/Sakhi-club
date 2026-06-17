@@ -1,0 +1,11 @@
+{
+  "name": "Remix: SwiftChat Messenger",
+  "description": "A bilingual messaging app for real-time chat, multimedia sharing, and calling, featuring a customizable dark-themed interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
